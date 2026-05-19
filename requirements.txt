@@ -1,0 +1,7 @@
+psycopg2-binary
+playwright
+playwright-stealth
+openpyxl
+pandas
+requests
+beautifulsoup4

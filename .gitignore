@@ -1,0 +1,20 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Runtime outputs & data
+*.log
+jobs.xlsx
+~$*.xlsx
+
+# Debug artifacts
+debug_*.html
+network_calls.txt
+
+# Claude Code config
+.claude/
+
+# OS & editor
+.DS_Store
+Thumbs.db
+*.swp
