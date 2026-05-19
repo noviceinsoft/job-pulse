@@ -1,4 +1,4 @@
-# VN Job Pulse
+# Job Pulse
 
 Daily pipeline that scrapes IT job postings from 4 Vietnamese job boards, tracks what's new, updated, or expired, and exports everything to Excel.
 
