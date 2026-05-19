@@ -1,5 +1,5 @@
 """
-config.py — Single place to configure VN Job Pulse.
+config.py — Single place to configure Job Pulse.
 
 Edit this file to change what jobs you track and which cities to search.
 Everything else (scrapers, classifier, pipeline) reads from here automatically.
@@ -18,7 +18,8 @@ Everything else (scrapers, classifier, pipeline) reads from here automatically.
 # hyphen/slug format each site requires.
 
 SEARCH_KEYWORDS = [
-
+    "data engineer",
+    "data scientist",
     "project manager",
     "scrum master",
     "delivery manager",
