@@ -1,4 +1,4 @@
-# BUGS.md — VN Job Pulse
+# BUGS.md — Job Pulse
 > Known issues per scraper. Read before modifying any scraper.
 
 ---
